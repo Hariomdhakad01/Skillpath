@@ -6,7 +6,7 @@ The project focuses on consuming live API data, handling different UI states, im
 
 ## 🚀 Live Demo
 
-[Add your deployed Framer / application URL here]
+https://modest-grapefruit-515428.framer.app/
 
 ## 📌 Overview
 
